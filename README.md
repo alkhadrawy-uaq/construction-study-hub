@@ -4,8 +4,10 @@ Interactive exam site with a course-selection homepage. Pick a course, then open
 
 ## Live site
 
-- **Firebase Hosting:** https://civ517-quiz.web.app
-- **GitHub Pages:** https://alkhadrawy-uaq.github.io/civ517-quiz/
+- **Firebase Hosting:** https://construction-study-hub.web.app
+- **GitHub Pages:** https://alkhadrawy-uaq.github.io/construction-study-hub/
+
+Old addresses (https://civ517-quiz.web.app and the old GitHub Pages path) redirect to the new ones.
 
 ## Courses
 
@@ -30,7 +32,7 @@ docs/apps/code-law/index.html      Egyptian Code & Law 182 exams app
 docs/apps/code-law/*.json          question bank, exams, RACI matrices, written answers, page map
 docs/apps/code-law/pages/*.webp    56 source-page scans used for the highlighted citations
 firebase.json                      Firebase Hosting config (public dir: docs)
-.firebaserc                        default Firebase project: civ517-quiz
+.firebaserc                        default Firebase project: construction-study-hub
 ```
 
 ## Progress storage
@@ -55,7 +57,7 @@ Then open http://localhost:8765/.
 ## Deploy
 
 ```bash
-npx firebase-tools deploy --only hosting --project civ517-quiz
+npx firebase-tools deploy --only hosting --project construction-study-hub
 ```
 
 GitHub Pages serves the same `docs/` folder from the `main` branch.
