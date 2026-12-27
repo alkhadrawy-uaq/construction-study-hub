@@ -7,6 +7,11 @@ Interactive exam generator for **CIV 517 Construction Economics**, covering:
 
 84 question types with fresh numbers on every attempt.
 
+## Live site
+
+- **Firebase Hosting:** https://civ517-quiz.web.app
+- **GitHub Pages:** https://alkhadrawy-uaq.github.io/civ517-quiz/
+
 ## Features
 
 - **Exam mode** — 50 questions (25 per chapter), 40-minute timer, auto-submit, score breakdown and full explanations (English question, Arabic explanation).
@@ -15,10 +20,24 @@ Interactive exam generator for **CIV 517 Construction Economics**, covering:
 - **Interest factors** — built-in compound interest factor calculator (F/P, P/F, F/A, A/F, P/A, A/P, P/G, A/G).
 - Everything is stored locally in the browser (`localStorage`); no server, no tracking, no external resources.
 
+## Project layout
+
+```
+docs/index.html   single self-contained page (the whole site)
+firebase.json     Firebase Hosting config (public dir: docs)
+.firebaserc       default Firebase project: civ517-quiz
+```
+
 ## Run locally
 
-Just open `index.html` in any modern browser — it is a single self-contained file.
+Open `docs/index.html` in any modern browser.
 
 ## Deploy
 
-Static site: publish the repository root on any static host (GitHub Pages, Cloudflare Pages, Netlify, …). No build step is required.
+```bash
+npm i -g firebase-tools
+firebase login
+firebase deploy --only hosting --project civ517-quiz
+```
+
+GitHub Pages serves the same `docs/` folder from the `main` branch.
